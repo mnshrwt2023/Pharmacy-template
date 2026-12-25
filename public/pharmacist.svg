@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" role="img" aria-label="Placeholder pharmacist portrait">
+  <rect width="320" height="400" fill="#e2e8f0" />
+  <rect x="0" y="340" width="320" height="60" fill="#cbd5e1" />
+  <circle cx="160" cy="148" r="56" fill="#94a3b8" />
+  <path d="M68 352c0-54 41-94 92-94s92 40 92 94v48H68v-48Z" fill="#94a3b8" />
+  <path d="M138 258h44l-22 34-22-34Z" fill="#f8fafc" />
+  <text x="160" y="376" text-anchor="middle" fill="#334155" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">
+    REPLACE WITH RECENT PHOTO
+  </text>
+</svg>

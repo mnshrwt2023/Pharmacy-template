@@ -1,0 +1,59 @@
+{
+  "isSampleData": true,
+  "theme": {
+    "accentHex": "#1E463A"
+  },
+  "publicUrl": "https://your-pharmacy-domain.example/",
+  "store": {
+    "firmName": "Arogya Retail Medical Store",
+    "tagline": "Licensed Retail Chemist & Druggist — Public Compliance Disclosure",
+    "storeType": "Standalone Retail Pharmacy",
+    "premisesAddress": "Shop No. 12, Ground Floor, Sector 18 Market, Ghaziabad, Uttar Pradesh 201001",
+    "phone": "+91 98765 43210",
+    "email": "contact@your-pharmacy-domain.example",
+    "timings": "Mon–Sun: 9:00 AM – 10:00 PM"
+  },
+  "licenseHolder": {
+    "name": "Rajesh Kumar Sharma",
+    "address": "House No. 45, Raj Nagar Extension, Ghaziabad, Uttar Pradesh 201017"
+  },
+  "drugLicenses": [
+    {
+      "form": "Form 20 (Retail)",
+      "number": "UP-GZB-20-000000",
+      "issuedOn": "2023-04-01",
+      "validUntil": "2028-03-31",
+      "status": "Active"
+    },
+    {
+      "form": "Form 21 (Retail — Schedule C & C1)",
+      "number": "UP-GZB-21-000000",
+      "issuedOn": "2023-04-01",
+      "validUntil": "2028-03-31",
+      "status": "Active"
+    }
+  ],
+  "pharmacists": [
+    {
+      "name": "Dr. Amit Verma, B.Pharm",
+      "registrationNumber": "UPPC-00000",
+      "council": "Uttar Pradesh Pharmacy Council (UPPC)",
+      "validUntil": "2029-12-31",
+      "status": "Valid",
+      "dutyHours": "9:00 AM – 9:00 PM (Mon–Sun)",
+      "photoUrl": "./pharmacist.svg"
+    }
+  ],
+  "stock": {
+    "lastUpdated": "2026-12-23T10:30:00+05:30",
+    "maxAgeDays": 7,
+    "showHospitalPricing": false,
+    "csvUrl": "./data/stock.csv",
+    "pageSize": 25
+  },
+  "compliance": {
+    "circularRef": "FSDA/OC/2026-27/3208",
+    "effectiveDate": "2026-11-01",
+    "disclaimer": "Verify exact disclosure wording and any local requirements against the signed UP FSDA circular or your District Drug Inspector."
+  }
+}

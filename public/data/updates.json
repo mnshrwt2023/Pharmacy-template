@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-12-23T10:30:00+05:30",
+    "itemCount": 40,
+    "updatedBy": "Store Admin",
+    "summary": "Weekly stock refresh from billing export. 2 items marked Out of Stock; 3 items marked Low Stock."
+  },
+  {
+    "date": "2026-12-16T09:45:00+05:30",
+    "itemCount": 38,
+    "updatedBy": "Store Admin",
+    "summary": "Weekly stock refresh. Added winter cough & cold formulations."
+  },
+  {
+    "date": "2026-12-09T11:15:00+05:30",
+    "itemCount": 35,
+    "updatedBy": "Store Admin",
+    "summary": "Initial published disclosure stock list."
+  }
+]
